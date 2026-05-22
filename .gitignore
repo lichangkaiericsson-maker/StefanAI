@@ -1,0 +1,44 @@
+# Electron build artifacts
+*.asar
+/dist
+/release
+/out
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Env & secrets
+.env
+.env.local
+.env.*
+*.key
+*.pem
+
+# User data & private config
+/userdata/
+/user-data/
+settings.json
+config.json
+token.json
+*-identity.json
+clawx-device-identity.json
+spectrai-device-identity.json
+SPECTRAI_API_TOKEN
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+*.tsbuildinfo
